@@ -23,7 +23,7 @@
   <a href="https://github.com/a-s905/zy/issues">问题反馈</a>
 </p>
 
-> 横幅为原创视觉示意；下方场景预览由插件内置矢量组件直接导出。实际界面随配色、窗口尺寸与 DSH 主题变化。
+> 横幅为原创视觉示意；背景示例由本机素材合成。实际界面随配色、窗口尺寸与 DSH 主题变化。
 
 ## 认识 dsh-xlnv
 
@@ -38,15 +38,6 @@
 ![本地背景示例：白龙与持剑女孩](docs/preview-local-backdrop.jpg)
 
 开启「使用本地创意工坊背景」后的全屏效果：开场以本机素材为背景，左侧文字遮罩保证可读，静态背景带缓慢推近动画。上图由 Wallpaper Engine 创意工坊「[白龙女](https://steamcommunity.com/sharedfiles/filedetails/?id=3161756441)」订阅素材合成，素材版权归原作者；仓库仅以此图作为效果示例。
-
-### 内置场景（无本地素材时回退）
-
-| 蓝海星灵（默认） | 大肥鱼蓝海 |
-| --- | --- |
-| ![蓝海星灵场景预览](docs/preview-celestial.png) | ![大肥鱼蓝海场景预览](docs/preview-ocean.png) |
-| 原创银蓝发角色、蓝紫星空、环绕光带与漂浮星点 | 圆滚滚的大肥鱼摆尾吐泡，海草与光柱的蓝色海底 |
-
-**极光航线**：柔和流光、星轨与通透面板的另一种空间层次，适合喜欢安静光效的你。
 
 ## 功能一览
 
@@ -203,7 +194,6 @@ https://raw.githubusercontent.com/a-s905/zy/main/index.json
 | [index.json](index.json) | 自定义插件市场索引 |
 | [使用教程](docs/USAGE.md) | 安装、配置、播放与故障排查 |
 | [插件详情](docs/DETAIL.md) | 插件管理器中的说明 |
-| [场景预览](docs/preview-celestial.png) | 内置矢量组件导出的展示图 |
 | [本地背景示例](docs/preview-local-backdrop.jpg) | 工坊素材合成的效果示例图 |
 | [Skill](skills/yg-startup-animation/SKILL.md) | 供 Agent 参考的使用和验证指南 |
 
