@@ -8,7 +8,7 @@
 <p align="center">DeepSeek Harness 六幕交互开场 · 双模板 · 个性设置 · 聊天横幅</p>
 
 <p align="center">
-  <img alt="Version 1.2.0" src="https://img.shields.io/badge/version-1.2.0-776BEB?style=flat-square">
+  <img alt="Version 1.2.1" src="https://img.shields.io/badge/version-1.2.1-776BEB?style=flat-square">
   <img alt="DeepSeek Harness plugin" src="https://img.shields.io/badge/DeepSeek_Harness-plugin-4D6BFE?style=flat-square">
   <img alt="Silent intro" src="https://img.shields.io/badge/audio-silent-527B73?style=flat-square">
   <img alt="Browser-local preferences" src="https://img.shields.io/badge/preferences-browser_local-667085?style=flat-square">
@@ -87,7 +87,7 @@ git clone https://github.com/a-s905/zy.git
 
 **聊天输入框下方 → dsh-xlnv · 个性设置 → 重播开场**
 
-在前两幕点击确认按钮继续。想提前结束，随时按 `Esc` 或点击右上角「跳过」。
+在前两幕点击确认按钮继续。等待时会显示扫描光环、动态信号条和提示圆点。想提前结束，随时按 `Esc`。开场右上角不再显示退出按钮。
 
 ### 4. 换成自己的风格
 
@@ -148,6 +148,20 @@ https://raw.githubusercontent.com/a-s905/zy/main/index.json
 这是 DSH 页面在 Client 插件挂载后显示的开场，不替换 Windows 开机画面或 DSH 原生预加载首屏。当前版本全程静音，没有内置音乐、配音和循环视频。
 
 </details>
+
+## 本地背景与换图
+
+开场默认使用内置原创插画。开启「使用本地创意工坊背景」后，优先读取本机素材（默认指向 Wallpaper Engine 订阅目录），仅本机可见、不上传。
+
+换用自己的图片：编辑插件目录下的 `media.local.json`（已被 `.gitignore` 排除）：
+
+```json
+{
+  "mediaPath": "D:\\你的图片目录\\photo.jpg"
+}
+```
+
+支持 `gif / png / jpg / jpeg / webp / mp4 / webm`。改完后在插件页关闭再开启 dsh-xlnv，或重启 DSH。文件缺失时自动回退内置插画。详见 [使用教程](docs/USAGE.md)。
 
 ## 更新与停用
 

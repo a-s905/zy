@@ -1,6 +1,6 @@
 {
   "name": "@local/yg-dsh-plugin",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "private": true,
   "description": "dsh-xlnv six-scene startup animation with templates and an optional chat banner.",
   "type": "module",
