@@ -10,6 +10,14 @@
 
 Skill 文件位于 [skills/yg-startup-animation/SKILL.md](skills/yg-startup-animation/SKILL.md)。它描述了如何使用、验证和扩展 YG 开机动画插件。
 
+## 插件市场
+
+仓库根目录的 [index.json](index.json) 是 DSH Plugin Market format 1 索引。将下面的地址添加到 DSH 插件市场索引后，就可以搜索 `YG 开机动画`：
+
+```text
+https://raw.githubusercontent.com/a-s905/zy/main/index.json
+```
+
 ## 目录
 
 - `index.js` Host 插件入口

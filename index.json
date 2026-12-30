@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "title": {
+    "en": "YG plugin index",
+    "zh-CN": "YG 插件索引"
+  },
+  "description": {
+    "en": "Installable DeepSeek Harness plugins maintained by a-s905.",
+    "zh-CN": "由 a-s905 维护的可安装 DeepSeek Harness 插件。"
+  },
+  "metadata": {
+    "categories": {
+      "appearance": {
+        "title": {
+          "en": "Appearance",
+          "zh-CN": "外观"
+        }
+      }
+    },
+    "labels": {
+      "local": {
+        "title": {
+          "en": "Local",
+          "zh-CN": "本地"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "@local/yg-dsh-plugin",
+      "title": {
+        "en": "YG startup animation",
+        "zh-CN": "YG 开机动画"
+      },
+      "description": {
+        "en": "An original silent three-scene startup animation for DeepSeek Harness with replay, welcome message, playback frequency, and aurora palette settings.",
+        "zh-CN": "为 DeepSeek Harness 定制的原创静音三幕开机动画，支持重播、欢迎语、播放频率和极光配色设置。"
+      },
+      "icon": "icon.svg",
+      "author": "a-s905",
+      "homepage": "https://github.com/a-s905/zy#readme",
+      "repository": {
+        "url": "https://github.com/a-s905/zy"
+      },
+      "metadata": {
+        "category": "appearance",
+        "keywords": ["yg", "startup", "animation", "boot", "appearance", "开机动画", "启动动画"],
+        "labels": ["local"]
+      },
+      "versions": [
+        {
+          "version": "1.1.1",
+          "publishTimestamp": 1798620000,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/a-s905/zy",
+            "commit": "d8c43a39030e7d813e86719b24d2e8b389b9e43e"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.2 <0.4.0"
+          }
+        }
+      ]
+    }
+  ]
+}
