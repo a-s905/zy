@@ -3,7 +3,7 @@ name: yg-startup-animation
 description: Operate and customize the YG startup animation plugin for DeepSeek Harness. Use this skill when the user wants to replay the intro, change its welcome message, adjust playback frequency or palette, inspect the plugin installation, or extend the animation and settings panel.
 ---
 
-# YG startup animation
+# dsh-xlnv
 
 This repository contains the `@local/yg-dsh-plugin` bundle for DeepSeek Harness.
 
@@ -18,7 +18,7 @@ This repository contains the `@local/yg-dsh-plugin` bundle for DeepSeek Harness.
 
 ## How to use
 
-1. Find `YG 开机动画` below the DSH composer.
+1. Find `dsh-xlnv` below the DSH composer.
 2. Open `开场设置`.
 3. Edit the welcome message, auto-play frequency, or palette.
 4. Choose `重播动画` to play the intro immediately.

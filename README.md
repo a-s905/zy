@@ -1,4 +1,4 @@
-# YG DSH startup animation
+# dsh-xlnv
 
 这是一个 DeepSeek Harness 本地插件，同时附带可复用的 DSH Skill。
 
@@ -8,11 +8,11 @@
 
 ## Skill
 
-Skill 文件位于 [skills/yg-startup-animation/SKILL.md](skills/yg-startup-animation/SKILL.md)。它描述了如何使用、验证和扩展 YG 开机动画插件。
+Skill 文件位于 [skills/yg-startup-animation/SKILL.md](skills/yg-startup-animation/SKILL.md)。它描述了如何使用、验证和扩展 dsh-xlnv 插件。
 
 ## 插件市场
 
-仓库根目录的 [index.json](index.json) 是 DSH Plugin Market format 1 索引。将下面的地址添加到 DSH 插件市场索引后，就可以搜索 `YG 开机动画`：
+仓库根目录的 [index.json](index.json) 是 DSH Plugin Market format 1 索引。在支持该格式的市场添加并成功加载下面的索引后，可以搜索 `dsh-xlnv`。公共 dsh-market 仍需独立收录，本仓库尚未确认获收录。
 
 ```text
 https://raw.githubusercontent.com/a-s905/zy/main/index.json
