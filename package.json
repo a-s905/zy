@@ -18,6 +18,7 @@
     "client.js",
     "cordis.patch.yml",
     "locale/*.json",
+    "skills",
     "docs",
     "icon.svg"
   ],
