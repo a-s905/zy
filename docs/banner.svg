@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-labelledby="xlnv-title xlnv-desc">
+  <title id="xlnv-title">dsh-xlnv 六幕开场</title>
+  <desc id="xlnv-desc">深蓝背景上的插件名称、紫青轨道圆环与六个场景标记。这是一张原创视觉示意图。</desc>
+  <defs>
+    <linearGradient id="xlnv-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1022"/><stop offset="1" stop-color="#101c32"/></linearGradient>
+    <radialGradient id="xlnv-light"><stop stop-color="#7663cf" stop-opacity=".42"/><stop offset="1" stop-color="#7663cf" stop-opacity="0"/></radialGradient>
+    <linearGradient id="xlnv-accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b5a5ff"/><stop offset="1" stop-color="#77d7db"/></linearGradient>
+    <pattern id="xlnv-grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#a1b6dd" stroke-opacity=".07"/></pattern>
+  </defs>
+  <rect width="1280" height="440" rx="22" fill="url(#xlnv-bg)"/>
+  <rect width="1280" height="440" rx="22" fill="url(#xlnv-grid)"/>
+  <ellipse cx="940" cy="215" rx="330" ry="240" fill="url(#xlnv-light)"/>
+  <g fill="none" stroke="url(#xlnv-accent)">
+    <ellipse cx="982" cy="207" rx="157" ry="85" transform="rotate(-25 982 207)" opacity=".6"/>
+    <ellipse cx="982" cy="207" rx="132" ry="145" transform="rotate(36 982 207)" opacity=".32"/>
+    <circle cx="982" cy="207" r="61" opacity=".85"/>
+    <path d="M960 207h44M982 185v44" stroke-width="2"/>
+    <circle cx="1122" cy="143" r="5" fill="#95d6ef" stroke="none"/>
+  </g>
+  <text x="70" y="80" fill="#a4bddc" font-family="ui-monospace,Consolas,monospace" font-size="12" letter-spacing="4">DEEPSEEK HARNESS / PERSONAL INTRO</text>
+  <text x="66" y="190" fill="#f0f4ff" font-family="system-ui,Segoe UI,sans-serif" font-size="84" font-weight="700" letter-spacing="-4">dsh-xlnv</text>
+  <text x="72" y="242" fill="#c0cde4" font-family="system-ui,Segoe UI,Microsoft YaHei,sans-serif" font-size="22" letter-spacing="3">为下一次构想，留一个开场。</text>
+  <text x="72" y="282" fill="#859aba" font-family="system-ui,Segoe UI,Microsoft YaHei,sans-serif" font-size="14">六幕交互开场 / 双模板 / 个性文案 / 聊天横幅</text>
+  <path d="M72 340H1208" stroke="#91a8d2" stroke-opacity=".18"/>
+  <g font-family="ui-monospace,Consolas,Microsoft YaHei,monospace" font-size="12">
+    <text x="72" y="378" fill="#b6aaff">01 信号</text><text x="260" y="378" fill="#aab9d4">02 身份</text><text x="448" y="378" fill="#aab9d4">03 轨道</text><text x="636" y="378" fill="#aab9d4">04 连接</text><text x="824" y="378" fill="#aab9d4">05 视野</text><text x="1012" y="378" fill="#8ed5cd">06 欢迎</text>
+  </g>
+  <text x="1206" y="418" text-anchor="end" fill="#7286a6" font-family="ui-monospace,Consolas,monospace" font-size="9" letter-spacing="2">ORIGINAL SILENT INTRO · CONCEPT ART</text>
+</svg>
