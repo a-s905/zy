@@ -1,0 +1,4 @@
+- insert:
+    - id: yg-dsh-plugin
+      name: '@local/yg-dsh-plugin'
+      config: {}

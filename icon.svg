@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="YG local plugin">
+  <rect width="128" height="128" rx="28" fill="#4D6BFE"/>
+  <path d="M29 32h18l17 27 17-27h18L73 77v19H55V77L29 32Z" fill="#fff"/>
+  <circle cx="98" cy="96" r="11" fill="#9AE66E"/>
+</svg>
