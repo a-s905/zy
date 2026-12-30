@@ -9,10 +9,11 @@ This repository contains the `@local/yg-dsh-plugin` bundle for DeepSeek Harness.
 
 ## User-facing capabilities
 
-- Three-scene silent intro with `YG · 个人工作空间` branding.
+- Six-scene silent intro with terminal and aurora templates.
 - Skip button, `Escape` shortcut, and an early `进入工作区` action.
 - Settings launcher below the conversation composer.
-- Welcome message, playback frequency, and palette preferences.
+- Nickname, welcome message, timing, playback frequency, and palette preferences.
+- An optional chat banner above the composer, with local image import, blur and a scrim. Off by default.
 - Violet aurora and mint aurora palettes.
 - Browser-local preference storage under `yg-startup-preferences-v1`.
 
@@ -46,4 +47,4 @@ The default frequency is once per day. `每次打开页面` plays on each page l
 
 ## Scope
 
-This skill describes the local plugin in this repository. It does not add music, video, chat wallpaper, external assets, or changes to DSH program files.
+This skill describes the plugin in this repository. It does not add music, video, full-window chat wallpaper, external assets, or changes to DSH program files. The optional banner uses its own allocated slot and does not replace other wallpaper plugins.

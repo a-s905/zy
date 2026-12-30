@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "dsh-xlnv",
-    "description": "Original silent aurora intro. Open dsh-xlnv below the composer to replay, edit the welcome message, or select daily, every page load, or manual playback. Preferences stay in this browser.",
+    "description": "Six-scene silent intro with terminal and aurora templates, nickname, welcome, timing and playback preferences. Open dsh-xlnv below the composer to configure or replay. An optional chat banner above the composer supports local images, blur and a scrim, and is off by default. Preferences stay in this browser.",
     "detail": "docs/DETAIL.md"
   }
 }
