@@ -34,8 +34,8 @@
         "zh-cn": "dsh-xlnv"
       },
       "description": {
-        "en": "Six-scene silent startup animation with celestial, aurora and ocean scenes, nickname, welcome message, timing and playback preferences, an optional local-image backdrop, and a chat banner.",
-        "zh-cn": "六幕静音开场，支持星灵、极光与蓝海场景、身份昵称、欢迎语、时长和播放频率，可选本机图片背景与聊天横幅。"
+        "en": "Six-scene silent startup animation with a bundled dragon-girl backdrop, celestial/aurora/ocean scene variants, nickname, welcome message, timing and playback preferences, local backdrop override, and a chat banner.",
+        "zh-cn": "六幕静音开场，自带白龙女默认背景，支持星灵/极光/蓝海场景、身份昵称、欢迎语、时长和播放频率、本机背景覆盖与聊天横幅。"
       },
       "icon": "https://raw.githubusercontent.com/a-s905/zy/main/icon.svg",
       "author": "a-s905",
@@ -49,6 +49,18 @@
         "labels": ["local"]
       },
       "versions": [
+        {
+          "version": "1.3.0",
+          "publishTimestamp": 1798625546,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/a-s905/zy",
+            "commit": "252bd81ea8151a79a2956fc4b18103af3e1b7b63"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.2 <0.4.0"
+          }
+        },
         {
           "version": "1.2.1",
           "publishTimestamp": 1798624545,
