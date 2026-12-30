@@ -121,8 +121,9 @@ git clone https://github.com/a-s905/zy.git
 
 ## 七、更换开场背景
 
-1. 打开个性设置，开启 **使用本地创意工坊背景**。
-2. 编辑插件目录下的 `media.local.json`（不会上传到 GitHub）：
+开场默认使用自带的「白龙女」合成背景。换用自己的图片：
+
+1. 编辑插件目录下的 `media.local.json`（已被 `.gitignore` 排除，不会上传）：
 
 ```json
 {
@@ -130,11 +131,12 @@ git clone https://github.com/a-s905/zy.git
 }
 ```
 
-3. 支持 `gif / png / jpg / jpeg / webp / mp4 / webm`。
-4. 在 DSH 插件页关闭再开启 dsh-xlnv，或重启 DSH。
-5. 设置面板会回显已加载素材的分辨率，确认换图生效。
+2. 支持 `gif / png / jpg / jpeg / webp / mp4 / webm`。
+3. 在 DSH 插件页关闭再开启 dsh-xlnv，或重启 DSH。
+4. 设置面板会回显已加载素材的分辨率，确认换图生效。
+5. 删除 `media.local.json` 恢复自带默认背景；关闭 **使用白龙女背景** 开关则使用内置插画。
 
-路径优先级：插件行配置 `mediaPath` > `media.local.json` > 默认 Workshop 订阅路径。文件缺失、开关关闭或系统开启减少动态效果时，回退内置静态插画。素材仅本机读取，不打包、不上传。
+路径优先级：插件行配置 `mediaPath` > `media.local.json` > 包内自带默认背景。开关关闭或系统开启减少动态效果时，回退内置静态插画。
 
 ## 八、更新与卸载
 

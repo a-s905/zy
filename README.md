@@ -29,15 +29,15 @@
 
 为 DeepSeek Harness 添加一段静音的六幕开场：星灵、极光、蓝海三种场景可选，首次使用设置一次昵称，之后只需一次「确认登录」即可进入自动演出。
 
-进入聊天后，还可以开启输入框上方的独立横幅，放上喜欢的图片和一句话；也可以把开场背景换成你自己本机的图片或动图。所有偏好只保存在当前浏览器。
+开场默认使用自带的「白龙女」星空白龙画面，也可覆盖为你本机的图片或动图；进入聊天后，还可以开启输入框上方的独立横幅，放上喜欢的图片和一句话。所有偏好只保存在当前浏览器。
 
 ## 场景一览
 
-### 本地背景示例 · 白龙女
+### 默认背景 · 白龙女
 
-![本地背景示例：白龙与持剑女孩](docs/preview-local-backdrop.jpg)
+![默认背景：白龙与持剑女孩](assets/backdrop.jpg)
 
-开启「使用本地创意工坊背景」后的全屏效果：开场以本机素材为背景，左侧文字遮罩保证可读，静态背景带缓慢推近动画。上图由 Wallpaper Engine 创意工坊「[白龙女](https://steamcommunity.com/sharedfiles/filedetails/?id=3161756441)」订阅素材合成，素材版权归原作者；仓库仅以此图作为效果示例。
+开场默认使用包内自带的「白龙女」合成背景：全屏铺满、左侧文字遮罩保证可读、静态背景带缓慢推近动画。素材由 Wallpaper Engine 创意工坊「[白龙女](https://steamcommunity.com/sharedfiles/filedetails/?id=3161756441)」订阅素材合成，版权归原作者，见[署名文档](docs/ATTRIBUTION.md)；可用本机图片覆盖，或关闭开关回退内置插画。
 
 ## 功能一览
 
@@ -51,7 +51,7 @@
 | 时长选择 | 自动演出合计 8、12 或 20 秒 |
 | 播放频率 | 每天一次、每次打开页面、仅手动重播 |
 | 全自动模式 | 关闭登录确认后全程自动播放 |
-| 本机背景 | 用自己的图片/动图做开场背景，设置回显实际分辨率 |
+| 默认背景 | 自带白龙女合成背景，可覆盖为本机图片，设置回显实际分辨率 |
 | 聊天横幅 | 自定义文字、本机图片、模糊与遮罩，默认关闭 |
 | 键盘操作 | `Esc` 跳过或关闭，`Tab` 切换控件，按钮支持键盘激活 |
 | 本机偏好 | 设置与横幅图片保存在当前浏览器，不跨设备同步 |
@@ -100,9 +100,7 @@ git clone https://github.com/a-s905/zy.git
 
 ## 本地背景与换图
 
-开场默认使用内置原创插画。开启「使用本地创意工坊背景」后，优先读取本机素材（默认指向 Wallpaper Engine 订阅目录），仅本机可见、不上传。
-
-换用自己的图片：编辑插件目录下的 `media.local.json`（已被 `.gitignore` 排除）：
+开场默认使用自带的「白龙女」合成背景（来源与版权见[署名文档](docs/ATTRIBUTION.md)）。换用自己的图片：编辑插件目录下的 `media.local.json`（已被 `.gitignore` 排除）：
 
 ```json
 {
@@ -114,8 +112,8 @@ git clone https://github.com/a-s905/zy.git
 - 改完后在插件页关闭再开启 dsh-xlnv，或重启 DSH
 - 设置面板回显已加载素材的分辨率，便于确认换图生效
 - 素材路由不缓存、URL 带时间戳，换图立即生效
-- 文件缺失、开关关闭或系统开启减少动态效果时，回退内置静态插画
-- 静态背景带缓慢推近动画；第三方素材请自行确认使用范围，插件包不捆绑工坊素材，仓库仅含一张展示示例图
+- 删除 `media.local.json` 即恢复自带默认背景；关闭「使用白龙女背景」开关则回退内置静态插画
+- 静态背景带缓慢推近动画；第三方素材请自行确认使用范围
 
 ## 聊天横幅
 
@@ -164,7 +162,7 @@ https://raw.githubusercontent.com/a-s905/zy/main/index.json
 <details>
 <summary><strong>为什么另一台电脑没有我的设置或图片？</strong></summary>
 
-偏好使用当前浏览器的本机存储；换电脑、换浏览器或清理站点数据后需重新设置。仓库保存插件代码、内置原创插画与一张背景示例图，不保存个人设置。
+偏好使用当前浏览器的本机存储；换电脑、换浏览器或清理站点数据后需重新设置。白龙女背景随插件包自带，新机器安装后即为同一默认画面；个人覆盖图与设置不跨设备同步。
 
 </details>
 
@@ -194,14 +192,15 @@ https://raw.githubusercontent.com/a-s905/zy/main/index.json
 | [index.json](index.json) | 自定义插件市场索引 |
 | [使用教程](docs/USAGE.md) | 安装、配置、播放与故障排查 |
 | [插件详情](docs/DETAIL.md) | 插件管理器中的说明 |
-| [本地背景示例](docs/preview-local-backdrop.jpg) | 工坊素材合成的效果示例图 |
+| [assets/backdrop.jpg](assets/backdrop.jpg) | 自带默认白龙女背景 |
+| [署名文档](docs/ATTRIBUTION.md) | 素材来源、版权与移除渠道 |
 | [Skill](skills/yg-startup-animation/SKILL.md) | 供 Agent 参考的使用和验证指南 |
 
 附带 Skill 是操作指导，安装 Skill 本身不会自动安装动画插件。
 
 ## 参考与致谢
 
-功能组织参考 [LeeRolling/dsh-boot-suite](https://github.com/LeeRolling/dsh-boot-suite)。dsh-xlnv 使用独立实现的视觉、文案和交互，未打包参考仓库的音频、图片或视频素材。
+功能组织参考 [LeeRolling/dsh-boot-suite](https://github.com/LeeRolling/dsh-boot-suite)。dsh-xlnv 使用独立实现的视觉、文案和交互，未打包参考仓库的音频、图片或视频素材。自带背景素材来源与版权见[署名文档](docs/ATTRIBUTION.md)。
 
 ---
 

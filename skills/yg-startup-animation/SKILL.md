@@ -13,7 +13,7 @@ This repository contains the `@local/yg-dsh-plugin` bundle for DeepSeek Harness.
 - Single login confirmation; the nickname is set on first run and edited later in Personalize.
 - `Escape` shortcut and an early `进入工作区` action during the automatic scenes. No top-right exit button.
 - Scene artwork and status dots while waiting for the login confirmation, with reduced-motion support.
-- Optional local backdrop via row config `mediaPath` or gitignored `media.local.json`; settings show the loaded resolution and the media route is cache-safe.
+- Bundled dragon-girl backdrop by default; override via row config `mediaPath` or gitignored `media.local.json`; settings show the loaded resolution and the media route is cache-safe.
 - Settings launcher below the conversation composer.
 - Nickname, welcome message, timing, playback frequency, and palette preferences.
 - An optional chat banner above the composer, with local image import, blur and a scrim. Off by default.

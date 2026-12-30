@@ -3,11 +3,10 @@ import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-// Local Wallpaper Engine subscription used as the intro backdrop on this machine.
-// Override with the row config `mediaPath`; when the file is absent the Client
-// falls back to the built-in original illustration. The asset is never copied
-// into the package or uploaded.
-const DEFAULT_MEDIA = 'D:\\Steam\\steamapps\\workshop\\content\\431960\\3161756441\\preview.gif';
+// Bundled default backdrop shipped with the package (see docs/ATTRIBUTION.md).
+// Override with the row config `mediaPath` or a gitignored media.local.json;
+// when no file resolves the Client falls back to the built-in illustration.
+const BUNDLED_MEDIA = path.join(path.dirname(fileURLToPath(import.meta.url)), 'assets', 'backdrop.jpg');
 
 const TYPES = {
   '.gif': 'image/gif',
@@ -34,7 +33,7 @@ function localMediaPath() {
 
 export function apply(ctx, config = {}) {
   const configured = typeof config.mediaPath === 'string' ? config.mediaPath.trim() : '';
-  const file = configured || localMediaPath() || DEFAULT_MEDIA;
+  const file = configured || localMediaPath() || BUNDLED_MEDIA;
   ctx.effect(() => ctx.webServer.register({
     kind: 'exact',
     path: '/xlnv-media/scene',

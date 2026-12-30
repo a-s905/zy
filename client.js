@@ -9,7 +9,7 @@ window.__ModuleLoader__.load({
     const templates = Object.freeze({ celestial: { className: 'xl-celestial', glyph: '✧' }, aurora: { className: 'yg-aurora', glyph: '✧' }, ocean: { className: 'xl-ocean', glyph: '≈' } });
     const dicts = {
       zh: {
-        mediaToggle: '使用本地创意工坊背景', mediaNote: '优先使用本机 Wallpaper Engine 订阅素材「白龙女」作为开场背景；文件缺失或关闭开关时回退内置星灵插画。素材仅在本机读取，不会上传。', mediaReady: '本地素材已加载', mediaMissing: '未检测到本地素材，使用内置插画', mediaOff: '本地背景已关闭，使用内置插画', mediaReduced: '系统减少动态效果已开启，使用静态内置插画',
+        mediaToggle: '使用白龙女背景', mediaNote: '开场默认使用包内自带的「白龙女」合成背景（素材来源见仓库署名文档）；可用 media.local.json 或行配置 mediaPath 覆盖为本机图片；关闭开关时回退内置星灵插画。', mediaReady: '背景素材已加载', mediaMissing: '未检测到背景素材，使用内置插画', mediaOff: '白龙女背景已关闭，使用内置插画', mediaReduced: '系统减少动态效果已开启，使用静态内置插画',
         starGreeting:'星海，正在等你', starVoyage:'星海启程', celestial: '蓝海星灵', celestialNote: '原创银蓝发角色、星空与环绕光带，全屏静音开场。', ocean: '大肥鱼蓝海', oceanNote: '保留摆尾、气泡与蓝色海底的轻松场景。',
         login:'确认登录', fish:'大肥鱼在等你', firstName:'首次使用 · 设置昵称', localOnly:'仅用于本机开场展示，昵称可在个性设置中修改。', sea:'蓝海启程',
         title: 'dsh-xlnv', launcher: 'dsh-xlnv · 个性设置', preferences: '个性开场与聊天横幅', settingsIntro: '六幕原创静音演出，给下一次构想一个开场。', close: '关闭', replay: '重播开场',
@@ -19,7 +19,7 @@ window.__ModuleLoader__.load({
         bannerEnabled: '显示聊天横幅', bannerNote: '位于输入框上方的独立区域，默认关闭。不会改变聊天背景或其他壁纸插件。', bannerText: '横幅文字', bannerDefault: '留一片空间，给下一个好想法。', bannerImage: '导入横幅图像', bannerImageHint: 'PNG、JPEG、WebP 或 GIF，最大 2 MB。图像保存在当前浏览器。', bannerBlur: '图像模糊', bannerShade: '图像遮罩', imageRemove: '移除图像', imageReady: '图像已导入', imageLoading: '正在读取图像…', imageTypeError: '请选择 PNG、JPEG、WebP 或 GIF 图像。', imageSizeError: '图像超过 2 MB，请选择较小的文件。', imageReadError: '图像读取失败，请重新选择。', imageQuotaError: '浏览器存储空间不足，图像仅在当前页面生效。', bannerEdit: '调整聊天横幅', unitPx: '像素', imageEmpty: '当前使用内置极光画面',
       },
       en: {
-        mediaToggle: 'Use local Workshop backdrop', mediaNote: 'Prefer the local Wallpaper Engine subscription "White Dragon Girl" as the intro backdrop. Falls back to the built-in illustration when the file is missing or the switch is off. The asset is read locally and never uploaded.', mediaReady: 'Local asset loaded', mediaMissing: 'No local asset found, using built-in art', mediaOff: 'Local backdrop off, using built-in art', mediaReduced: 'Reduced motion is on, using static built-in art',
+        mediaToggle: 'Use dragon-girl backdrop', mediaNote: 'The intro uses the bundled "White Dragon Girl" composite backdrop by default (see attribution in the repo). Override with media.local.json or row config mediaPath; turning the switch off falls back to the built-in celestial illustration.', mediaReady: 'Backdrop loaded', mediaMissing: 'No backdrop found, using built-in art', mediaOff: 'Dragon-girl backdrop off, using built-in art', mediaReduced: 'Reduced motion is on, using static built-in art',
         starGreeting:'The stars are waiting', starVoyage:'Into the stars', celestial: 'Celestial blue', celestialNote: 'Original silver-blue character art, a star field and flowing light ribbons.', ocean: 'Big fish ocean', oceanNote: 'Keep the original blue fish, bubbles and ocean scene.',
         login:'Confirm login', fish:'Your big blue fish is waiting', firstName:'First visit · Choose a nickname', localOnly:'Local intro only. Edit your nickname in Personalize.', sea:'Blue ocean',
         exitHint: 'Press Esc to return to the workspace',
