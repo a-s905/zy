@@ -34,8 +34,8 @@
         "zh-cn": "dsh-xlnv"
       },
       "description": {
-        "en": "An original silent three-scene startup animation for DeepSeek Harness with replay, welcome message, playback frequency, and aurora palette settings.",
-        "zh-cn": "为 DeepSeek Harness 定制的原创静音三幕开机动画，支持重播、欢迎语、播放频率和极光配色设置。"
+        "en": "Six-scene silent startup animation with terminal and aurora templates, nickname, welcome message, timing and playback preferences, plus an optional local-image chat banner.",
+        "zh-cn": "六幕静音开场，支持终端与极光模板、身份昵称、欢迎语、时长和播放频率，以及可导入本机图片的聊天横幅。"
       },
       "icon": "https://raw.githubusercontent.com/a-s905/zy/main/icon.svg",
       "author": "a-s905",
@@ -49,6 +49,18 @@
         "labels": ["local"]
       },
       "versions": [
+        {
+          "version": "1.2.0",
+          "publishTimestamp": 1798614221,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/a-s905/zy",
+            "commit": "c85b1386f7ec89759f5a0549a334ddc8481427ad"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.2 <0.4.0"
+          }
+        },
         {
           "version": "1.1.1",
           "publishTimestamp": 1798620000,
