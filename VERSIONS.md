@@ -12,6 +12,7 @@
 | 1.4.0 | `v1.4.0` | `a338080` | 幕间扫光转场与文案入场 | [Release](https://github.com/a-s905/zy/releases/tag/v1.4.0) · [ZIP](https://codeload.github.com/a-s905/zy/zip/refs/tags/v1.4.0) |
 | 1.5.0 | `v1.5.0` | `3f3345c` | 六种轮换转场、幕号印章、每幕色调呼吸 | [Release](https://github.com/a-s905/zy/releases/tag/v1.5.0) · [ZIP](https://codeload.github.com/a-s905/zy/zip/refs/tags/v1.5.0) |
 | 1.6.0 | `v1.6.0` | `bcb5f16` | 环境特效包：极光流、粒子、流星、视差、流光、颗粒、玻璃面板 | [Release](https://github.com/a-s905/zy/releases/tag/v1.6.0) · [ZIP](https://codeload.github.com/a-s905/zy/zip/refs/tags/v1.6.0) |
+| 1.6.1 | `v1.6.1` | 见标签 | 修复视差 effect 先于 state 声明导致的开场渲染崩溃 | [Release](https://github.com/a-s905/zy/releases/tag/v1.6.1) · [ZIP](https://codeload.github.com/a-s905/zy/zip/refs/tags/v1.6.1) |
 
 全部 Release 见 <https://github.com/a-s905/zy/releases>。
 

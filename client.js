@@ -496,6 +496,19 @@ window.__ModuleLoader__.load({
           const [phase, setPhase] = React.useState(0);
           const [trans, setTrans] = React.useState(0);
           React.useEffect(() => { if (state.view === 'intro') setTrans(v => v + 1); }, [phase, state.view]);
+          const [elapsed, setElapsed] = React.useState(0);
+          const [imageStatus, setImageStatus] = React.useState('');
+          const [media, setMedia] = React.useState('pending');
+          const [mediaUrl, setMediaUrl] = React.useState('');
+          const [mediaInfo, setMediaInfo] = React.useState('');
+          const [reduced, setReduced] = React.useState(false);
+          React.useEffect(() => {
+            const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+            const sync = () => setReduced(mq.matches);
+            sync();
+            mq.addEventListener('change', sync);
+            return () => mq.removeEventListener('change', sync);
+          }, []);
           React.useEffect(() => {
             if (reduced || state.view !== 'intro') return;
             const el = ref.current;
@@ -515,19 +528,6 @@ window.__ModuleLoader__.load({
             el.addEventListener('pointermove', onMove);
             return () => { el.removeEventListener('pointermove', onMove); if (raf) cancelAnimationFrame(raf); el.style.removeProperty('--xl-px'); el.style.removeProperty('--xl-py'); };
           }, [reduced, state.view]);
-          const [elapsed, setElapsed] = React.useState(0);
-          const [imageStatus, setImageStatus] = React.useState('');
-          const [media, setMedia] = React.useState('pending');
-          const [mediaUrl, setMediaUrl] = React.useState('');
-          const [mediaInfo, setMediaInfo] = React.useState('');
-          const [reduced, setReduced] = React.useState(false);
-          React.useEffect(() => {
-            const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
-            const sync = () => setReduced(mq.matches);
-            sync();
-            mq.addEventListener('change', sync);
-            return () => mq.removeEventListener('change', sync);
-          }, []);
           React.useEffect(() => {
             if (!state.prefs.useWorkshop || reduced) { setMedia('off'); return; }
             let alive = true;

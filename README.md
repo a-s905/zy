@@ -8,7 +8,7 @@
 <p align="center">DeepSeek Harness 六幕静音开场 · 三大场景 · 单次确认 · 本机背景 · 聊天横幅</p>
 
 <p align="center">
-  <img alt="Version 1.6.0" src="https://img.shields.io/badge/version-1.6.0-776BEB?style=flat-square">
+  <img alt="Version 1.6.1" src="https://img.shields.io/badge/version-1.6.1-776BEB?style=flat-square">
   <img alt="DeepSeek Harness plugin" src="https://img.shields.io/badge/DeepSeek_Harness-plugin-4D6BFE?style=flat-square">
   <img alt="Silent intro" src="https://img.shields.io/badge/audio-silent-527B73?style=flat-square">
   <img alt="Browser-local preferences" src="https://img.shields.io/badge/preferences-browser_local-667085?style=flat-square">
