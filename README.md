@@ -183,6 +183,14 @@ https://raw.githubusercontent.com/a-s905/zy/main/index.json
 - 只想隐藏横幅：关闭 **显示聊天横幅**
 - 停用整个插件：在 DSH **插件** 页关闭 dsh-xlnv
 
+## 版本备份与回档
+
+每个已发布版本都有 Git 标签、GitHub Release 与 ZIP 下载，版本清单与下载链接见 [VERSIONS.md](VERSIONS.md)，全部 Release 见 [Releases](https://github.com/a-s905/zy/releases)。
+
+- Git 安装：`.\switch-version.ps1 -Version 1.3.0` 一键切换，然后重载插件；回最新用 `git checkout main`
+- ZIP 安装：下载对应版本 ZIP 解压到新目录重新安装，旧目录保留即备份
+- 浏览器偏好不随回档改变；旧版本忽略不认识的新偏好字段
+
 ## 仓库结构
 
 | 文件 | 用途 |
@@ -196,6 +204,8 @@ https://raw.githubusercontent.com/a-s905/zy/main/index.json
 | [插件详情](docs/DETAIL.md) | 插件管理器中的说明 |
 | [assets/backdrop.jpg](assets/backdrop.jpg) | 自带默认白龙女背景 |
 | [署名文档](docs/ATTRIBUTION.md) | 素材来源、版权与移除渠道 |
+| [VERSIONS.md](VERSIONS.md) | 版本清单、下载与回档 |
+| [switch-version.ps1](switch-version.ps1) | 一键切换历史版本 |
 | [Skill](skills/yg-startup-animation/SKILL.md) | 供 Agent 参考的使用和验证指南 |
 
 附带 Skill 是操作指导，安装 Skill 本身不会自动安装动画插件。

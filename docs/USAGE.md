@@ -179,7 +179,18 @@ git pull
 
 反馈问题时，请提供 DSH 版本、插件版本、使用的模板、复现步骤和截图。请勿附上账号凭据或其他私人信息。
 
-## 十、Skill 和插件的关系
+## 十、回档到喜欢的版本
+
+每个版本都有标签与 Release 下载，清单见 [VERSIONS.md](../VERSIONS.md)。
+
+1. Git 安装：仓库目录执行 `.\switch-version.ps1 -Version 1.3.0`（或 `git fetch --tags` 后 `git checkout v1.3.0`）。
+2. ZIP 安装：下载对应版本 ZIP，解压到新目录后在插件页重新安装。
+3. 在 DSH 插件页把 dsh-xlnv 关闭再开启，或重启 DSH。
+4. 回最新：`git checkout main` 或重新安装最新 ZIP。
+
+浏览器偏好不受回档影响；1.3.0 起白龙女背景随包自带，更早版本无本机素材时回退内置插画。
+
+## 十一、Skill 和插件的关系
 
 仓库附带 [yg-startup-animation Skill](../skills/yg-startup-animation/SKILL.md)，用于让 Agent 了解如何使用和验证插件。
 
