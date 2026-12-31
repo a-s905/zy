@@ -18,6 +18,7 @@
 | 1.8.0 | `v1.8.0` | 见标签 | 开场改为参考视频版型：浅青绿鱼群水下背景 + 居中深色卡片布局 | [Release](https://github.com/a-s905/zy/releases/tag/v1.8.0) · [ZIP](https://codeload.github.com/a-s905/zy/zip/refs/tags/v1.8.0) |
 | 1.8.1 | `v1.8.1` | 见标签 | 移除自绘水下背景板，改半透明遮罩露出本机壁纸；只保留居中开机卡片 | [Release](https://github.com/a-s905/zy/releases/tag/v1.8.1) · [ZIP](https://codeload.github.com/a-s905/zy/zip/refs/tags/v1.8.1) |
 | 1.8.2 | `v1.8.2` | 见标签 | 卡片改随屏幕自适应近全屏（96vw / 92vh 取小），文案与按钮字号放大 | [Release](https://github.com/a-s905/zy/releases/tag/v1.8.2) · [ZIP](https://codeload.github.com/a-s905/zy/zip/refs/tags/v1.8.2) |
+| 1.9.0 | `v1.9.0` | 见标签 | 开场改全屏：场景图铺满整窗，无边距无圆角；文案左下、跳过右下、进度底边 | [Release](https://github.com/a-s905/zy/releases/tag/v1.9.0) · [ZIP](https://codeload.github.com/a-s905/zy/zip/refs/tags/v1.9.0) |
 
 全部 Release 见 <https://github.com/a-s905/zy/releases>。
 
