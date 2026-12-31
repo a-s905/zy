@@ -15,6 +15,7 @@ This repository contains the `@local/yg-dsh-plugin` bundle for DeepSeek Harness.
 - Scene artwork and status dots while waiting for the login confirmation, with reduced-motion support.
 - Static presentation since 1.7.0: scenes switch directly with no transitions, particles, meteors, parallax, shimmer, ken-burns or floating animations; only the functional progress bar and basic hover feedback remain. Motion-heavy builds remain available as tags v1.4.0-v1.6.2.
 - Card-style intro layout since 1.8.0: a centered dark card holding the scene art, bottom-left copy, bottom-right skip and a thin bottom progress line; since 1.8.1 the stage is a translucent scrim over the user's own wallpaper (no painted backdrop).
+- Since 1.8.2 the card scales with the viewport (min(96vw, 92vh*16/9)) so it stays near-fullscreen on large displays; copy and button sizes enlarged accordingly.
 - Bundled dragon-girl backdrop by default; override via row config `mediaPath` or gitignored `media.local.json`; settings show the loaded resolution and the media route is cache-safe.
 - Settings launcher below the conversation composer.
 - Nickname, welcome message, timing, playback frequency, and palette preferences.
