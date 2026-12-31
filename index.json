@@ -50,6 +50,18 @@
       },
       "versions": [
         {
+          "version": "1.6.0",
+          "publishTimestamp": 1798677444,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/a-s905/zy",
+            "commit": "bcb5f16c45c5032a05f16f0e2af84664cbf735b4"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.2 <0.4.0"
+          }
+        },
+        {
           "version": "1.5.0",
           "publishTimestamp": 1798676997,
           "source": {
