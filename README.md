@@ -8,7 +8,7 @@
 <p align="center">DeepSeek Harness 六幕静音开场 · 三大场景 · 单次确认 · 本机背景 · 聊天横幅</p>
 
 <p align="center">
-  <img alt="Version 1.7.0" src="https://img.shields.io/badge/version-1.7.0-776BEB?style=flat-square">
+  <img alt="Version 1.8.0" src="https://img.shields.io/badge/version-1.8.0-776BEB?style=flat-square">
   <img alt="DeepSeek Harness plugin" src="https://img.shields.io/badge/DeepSeek_Harness-plugin-4D6BFE?style=flat-square">
   <img alt="Silent intro" src="https://img.shields.io/badge/audio-silent-527B73?style=flat-square">
   <img alt="Browser-local preferences" src="https://img.shields.io/badge/preferences-browser_local-667085?style=flat-square">
@@ -29,7 +29,7 @@
 
 为 DeepSeek Harness 添加一段静音的六幕开场：星灵、极光、蓝海三种场景可选，首次使用设置一次昵称，之后只需一次「确认登录」即可进入自动演出。
 
-开场默认使用自带的「白龙女」星空白龙画面，也可覆盖为你本机的图片或动图；进入聊天后，还可以开启输入框上方的独立横幅，放上喜欢的图片和一句话。所有偏好只保存在当前浏览器。
+开场默认使用自带的「白龙女」合成背景，置于**居中深色卡片**中：外围是浅青绿鱼群水下背景，卡片左下文案、右下跳过、底边细进度；也可覆盖为你本机的图片或动图。进入聊天后，还可以开启输入框上方的独立横幅，放上喜欢的图片和一句话。所有偏好只保存在当前浏览器。
 
 ## 场景一览
 
@@ -45,6 +45,7 @@
 | --- | --- |
 | 六幕开场 | 首幕一次确认，其余自动演出，可随时跳过 |
 | 静态呈现 | 无转场/粒子/视差/流光等动感特效，画面安静稳定；仅保留功能性进度与基础悬浮反馈 |
+| 开场版型 | 参考视频版型：水下鱼群背景 + 居中深色卡片（场景图 / 左下文案 / 右下跳过 / 底边进度） |
 | 首次昵称 | 第一次使用时填写昵称，之后只在个性设置中修改 |
 | 三大场景 | 蓝海星灵、极光航线、大肥鱼蓝海 |
 | 三套配色 | 星云紫、冰川青、日冕金 |

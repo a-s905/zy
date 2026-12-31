@@ -14,6 +14,7 @@ This repository contains the `@local/yg-dsh-plugin` bundle for DeepSeek Harness.
 - `Escape` shortcut and an early `进入工作区` action during the automatic scenes. No top-right exit button.
 - Scene artwork and status dots while waiting for the login confirmation, with reduced-motion support.
 - Static presentation since 1.7.0: scenes switch directly with no transitions, particles, meteors, parallax, shimmer, ken-burns or floating animations; only the functional progress bar and basic hover feedback remain. Motion-heavy builds remain available as tags v1.4.0-v1.6.2.
+- Card-style intro layout since 1.8.0: aqua underwater fish backdrop with a centered dark card holding the scene art, bottom-left copy, bottom-right skip and a thin bottom progress line.
 - Bundled dragon-girl backdrop by default; override via row config `mediaPath` or gitignored `media.local.json`; settings show the loaded resolution and the media route is cache-safe.
 - Settings launcher below the conversation composer.
 - Nickname, welcome message, timing, playback frequency, and palette preferences.
