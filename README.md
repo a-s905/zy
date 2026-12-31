@@ -8,7 +8,7 @@
 <p align="center">DeepSeek Harness 六幕静音开场 · 三大场景 · 单次确认 · 本机背景 · 聊天横幅</p>
 
 <p align="center">
-  <img alt="Version 1.5.0" src="https://img.shields.io/badge/version-1.5.0-776BEB?style=flat-square">
+  <img alt="Version 1.6.0" src="https://img.shields.io/badge/version-1.6.0-776BEB?style=flat-square">
   <img alt="DeepSeek Harness plugin" src="https://img.shields.io/badge/DeepSeek_Harness-plugin-4D6BFE?style=flat-square">
   <img alt="Silent intro" src="https://img.shields.io/badge/audio-silent-527B73?style=flat-square">
   <img alt="Browser-local preferences" src="https://img.shields.io/badge/preferences-browser_local-667085?style=flat-square">
@@ -45,6 +45,7 @@
 | --- | --- |
 | 六幕开场 | 首幕一次确认，其余自动演出，可随时跳过 |
 | 幕间转场 | 六种轮换：扫光、故障切片、光环扩散、CRT 扫描、星芒爆发、幕布合开；叠加幕号印章与每幕色调呼吸，减少动态效果时静止 |
+| 环境特效 | 极光流、萤火粒子与花瓣、流星、胶片颗粒与暗角、鼠标视差、标题流光、色差入场、进度彗星、玻璃拟态设置面板 |
 | 首次昵称 | 第一次使用时填写昵称，之后只在个性设置中修改 |
 | 三大场景 | 蓝海星灵、极光航线、大肥鱼蓝海 |
 | 三套配色 | 星云紫、冰川青、日冕金 |
