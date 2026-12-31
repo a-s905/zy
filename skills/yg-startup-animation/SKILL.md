@@ -13,8 +13,7 @@ This repository contains the `@local/yg-dsh-plugin` bundle for DeepSeek Harness.
 - Single login confirmation; the nickname is set on first run and edited later in Personalize.
 - `Escape` shortcut and an early `进入工作区` action during the automatic scenes. No top-right exit button.
 - Scene artwork and status dots while waiting for the login confirmation, with reduced-motion support.
-- Six rotating inter-scene transitions (sweep, glitch slices, iris ring, CRT scan, star burst, curtain close-open) plus act-number stamp and per-act tint, with staggered blurred text entrance; disabled under reduced motion.
-- Ambient effect layer: aurora drift, firefly particles and petals, shooting stars, film grain and vignette, pointer parallax on the backdrop, shimmer title, chromatic-aberration entrance, progress comet head, glassmorphism settings panel; all static under reduced motion.
+- Static presentation since 1.7.0: scenes switch directly with no transitions, particles, meteors, parallax, shimmer, ken-burns or floating animations; only the functional progress bar and basic hover feedback remain. Motion-heavy builds remain available as tags v1.4.0-v1.6.2.
 - Bundled dragon-girl backdrop by default; override via row config `mediaPath` or gitignored `media.local.json`; settings show the loaded resolution and the media route is cache-safe.
 - Settings launcher below the conversation composer.
 - Nickname, welcome message, timing, playback frequency, and palette preferences.
