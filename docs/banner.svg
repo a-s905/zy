@@ -4,16 +4,26 @@
   <defs>
     <linearGradient id="xlnv-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1022"/><stop offset="1" stop-color="#101c32"/></linearGradient>
     <radialGradient id="xlnv-light"><stop stop-color="#7663cf" stop-opacity=".42"/><stop offset="1" stop-color="#7663cf" stop-opacity="0"/></radialGradient>
+    <radialGradient id="xlnv-light2"><stop stop-color="#3fb9d8" stop-opacity=".30"/><stop offset="1" stop-color="#3fb9d8" stop-opacity="0"/></radialGradient>
     <linearGradient id="xlnv-accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b5a5ff"/><stop offset="1" stop-color="#77d7db"/></linearGradient>
     <pattern id="xlnv-grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#a1b6dd" stroke-opacity=".07"/></pattern>
   </defs>
   <rect width="1280" height="440" rx="22" fill="url(#xlnv-bg)"/>
   <rect width="1280" height="440" rx="22" fill="url(#xlnv-grid)"/>
   <ellipse cx="940" cy="215" rx="330" ry="240" fill="url(#xlnv-light)"/>
+  <ellipse cx="1150" cy="330" rx="260" ry="180" fill="url(#xlnv-light2)"/>
+  <g fill="#cfe4ff">
+    <circle cx="180" cy="60" r="1.6" opacity=".8"/><circle cx="420" cy="44" r="1.2" opacity=".6"/><circle cx="640" cy="90" r="1.8" opacity=".75"/><circle cx="760" cy="40" r="1.2" opacity=".5"/><circle cx="1180" cy="70" r="1.6" opacity=".7"/><circle cx="1240" cy="180" r="1.2" opacity=".55"/><circle cx="520" cy="300" r="1.4" opacity=".5"/><circle cx="300" cy="330" r="1.2" opacity=".45"/><circle cx="880" cy="60" r="1.4" opacity=".65"/><circle cx="1060" cy="330" r="1.5" opacity=".5"/>
+  </g>
+  <g fill="none" stroke="url(#xlnv-accent)" opacity=".5">
+    <path d="M60 120 C 300 40 620 30 900 60" stroke-width="1.2"/>
+    <path d="M120 300 C 400 250 700 240 1000 260" stroke-width=".8" opacity=".6"/>
+  </g>
   <g fill="none" stroke="url(#xlnv-accent)">
     <ellipse cx="982" cy="207" rx="157" ry="85" transform="rotate(-25 982 207)" opacity=".6"/>
     <ellipse cx="982" cy="207" rx="132" ry="145" transform="rotate(36 982 207)" opacity=".32"/>
     <circle cx="982" cy="207" r="61" opacity=".85"/>
+    <circle cx="982" cy="207" r="86" opacity=".22"/>
     <path d="M960 207h44M982 185v44" stroke-width="2"/>
     <circle cx="1122" cy="143" r="5" fill="#95d6ef" stroke="none"/>
   </g>
